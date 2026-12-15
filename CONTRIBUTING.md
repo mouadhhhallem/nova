@@ -17,6 +17,7 @@ npm test             # run the scanner test suite
 - Browse [issues labelled `good first issue`](https://github.com/mouadhhhallem/nova/labels/good%20first%20issue). Each one is small and self-contained.
 - Harder, higher-impact work is labelled [`help wanted`](https://github.com/mouadhhhallem/nova/labels/help%20wanted).
 - Have your own idea? Open an issue first and describe it. See [ROADMAP.md](ROADMAP.md) for the direction.
+- Checking layout changes? Follow the [responsive UI QA checklist](docs/RESPONSIVE_QA.md).
 - Comment "I'll take this" on an issue so nobody duplicates work. No permission needed.
 - New to detection rules? Follow the [first detection rule walkthrough](docs/FIRST_DETECTION_RULE.md) for a verified, synthetic YARA-X example and its tests.
 
